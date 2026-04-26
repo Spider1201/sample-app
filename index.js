@@ -16,6 +16,8 @@ app.get('/', (req, res) => {
           }
 
           .box {
+            display: flex;
+            justify-content: center;
             background: #fff;
             padding: 20px;
             border: 1px solid #ddd;
@@ -38,7 +40,6 @@ app.get('/', (req, res) => {
           <p><b>Time:</b> ${new Date().toLocaleString("en-NG", {
             timeZone: "Africa/Lagos"
         })}</p>
-          <p><b>Node:</b> ${process.version}</p>
         </div>
       </body>
     </html>
